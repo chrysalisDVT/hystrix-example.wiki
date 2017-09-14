@@ -15,3 +15,4 @@ The Project is implemented as a spring-boot project
   `<artifactId>spring-cloud-starter-hystrix</artifactId>`  
 `</dependency>`  
 
+We require actuator dependency because whenever the command method is executed, actuator would publish the metrics on **http://<APP_HOST>:<APP_PORT>/hystrix.stream**
